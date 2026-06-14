@@ -1,0 +1,4 @@
+place the updated excel workbooks inside: Data. The names should follow these patterns,
+- PostcodeLending*.xlsx
+- businessdemographyexceltables*.xlsx
+then double click run_dashboard.bat, after powerBi opens click home -> refresh. it'll reload the report models using the updated source data.

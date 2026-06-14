@@ -1,0 +1,505 @@
+Series,Reporting Period,Value,Period Sort,Metric,Units,Value (£bn),Frequency,Coverage,Axis,Is Total
+East,Q2 2013,14085453166.7455,1,Lending Value Outstanding,GBP,14.0854531667455,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2013,11053094270.7457,1,Lending Value Outstanding,GBP,11.053094270745701,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2013,42723743916.35248,1,Lending Value Outstanding,GBP,42.723743916352475,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2013,6192836072.989534,1,Lending Value Outstanding,GBP,6.192836072989534,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2013,22565808079.00733,1,Lending Value Outstanding,GBP,22.565808079007333,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2013,15123249215.719355,1,Lending Value Outstanding,GBP,15.123249215719355,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2013,26333159313.86013,1,Lending Value Outstanding,GBP,26.33315931386013,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2013,22376017769.771393,1,Lending Value Outstanding,GBP,22.376017769771394,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2013,9619855735.3779,1,Lending Value Outstanding,GBP,9.619855735377898,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2013,18924169946.177246,1,Lending Value Outstanding,GBP,18.924169946177248,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2013,14496612513.253674,1,Lending Value Outstanding,GBP,14.496612513253673,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2013,203494000000.00024,1,Lending Value Outstanding,GBP,203.49400000000026,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2013,14050294872.58968,2,Lending Value Outstanding,GBP,14.05029487258968,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2013,10999691868.64016,2,Lending Value Outstanding,GBP,10.99969186864016,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2013,41482104860.323006,2,Lending Value Outstanding,GBP,41.482104860323005,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2013,6463127926.26911,2,Lending Value Outstanding,GBP,6.4631279262691095,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2013,22082194501.85132,2,Lending Value Outstanding,GBP,22.08219450185132,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2013,16137619405.190342,2,Lending Value Outstanding,GBP,16.137619405190343,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2013,25848333745.48575,2,Lending Value Outstanding,GBP,25.84833374548575,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2013,22361212337.23634,2,Lending Value Outstanding,GBP,22.36121233723634,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2013,9308746259.236961,2,Lending Value Outstanding,GBP,9.308746259236962,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2013,18578079667.72316,2,Lending Value Outstanding,GBP,18.57807966772316,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2013,14704594555.453987,2,Lending Value Outstanding,GBP,14.704594555453987,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2013,202015999999.99982,2,Lending Value Outstanding,GBP,202.01599999999982,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2013,13846018324.514862,3,Lending Value Outstanding,GBP,13.846018324514862,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2013,10869784821.506271,3,Lending Value Outstanding,GBP,10.869784821506272,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2013,40962571781.63887,3,Lending Value Outstanding,GBP,40.96257178163887,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2013,6367419780.499174,3,Lending Value Outstanding,GBP,6.367419780499174,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2013,21572954924.890167,3,Lending Value Outstanding,GBP,21.572954924890166,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2013,16123821435.59695,3,Lending Value Outstanding,GBP,16.123821435596952,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2013,25695665248.338272,3,Lending Value Outstanding,GBP,25.695665248338273,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2013,22282286039.36985,3,Lending Value Outstanding,GBP,22.28228603936985,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2013,8930593685.581661,3,Lending Value Outstanding,GBP,8.93059368558166,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2013,18429356842.145306,3,Lending Value Outstanding,GBP,18.429356842145307,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2013,14575527115.919134,3,Lending Value Outstanding,GBP,14.575527115919135,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2013,199656000000.00052,3,Lending Value Outstanding,GBP,199.65600000000052,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2014,13884981906.777864,4,Lending Value Outstanding,GBP,13.884981906777865,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2014,10853027029.454733,4,Lending Value Outstanding,GBP,10.853027029454733,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2014,40728362977.53576,4,Lending Value Outstanding,GBP,40.72836297753576,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2014,6336657504.715094,4,Lending Value Outstanding,GBP,6.3366575047150935,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2014,21607047534.382324,4,Lending Value Outstanding,GBP,21.607047534382325,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2014,16254550771.123432,4,Lending Value Outstanding,GBP,16.254550771123434,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2014,25605605605.999454,4,Lending Value Outstanding,GBP,25.605605605999454,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2014,22142955070.541504,4,Lending Value Outstanding,GBP,22.142955070541504,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2014,9017588251.478605,4,Lending Value Outstanding,GBP,9.017588251478605,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2014,18198515267.70833,4,Lending Value Outstanding,GBP,18.198515267708327,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2014,14510708080.28326,4,Lending Value Outstanding,GBP,14.51070808028326,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2014,199140000000.00037,4,Lending Value Outstanding,GBP,199.14000000000036,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2014,13864418323.787987,5,Lending Value Outstanding,GBP,13.864418323787987,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2014,10859110008.092516,5,Lending Value Outstanding,GBP,10.859110008092516,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2014,40167921093.68657,5,Lending Value Outstanding,GBP,40.167921093686566,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2014,6544455665.568525,5,Lending Value Outstanding,GBP,6.544455665568525,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2014,21688504246.490303,5,Lending Value Outstanding,GBP,21.688504246490304,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2014,16340601093.62532,5,Lending Value Outstanding,GBP,16.34060109362532,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2014,25490973028.37318,5,Lending Value Outstanding,GBP,25.49097302837318,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2014,22286087757.586617,5,Lending Value Outstanding,GBP,22.286087757586618,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2014,9050540801.48679,5,Lending Value Outstanding,GBP,9.05054080148679,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2014,18242258932.112465,5,Lending Value Outstanding,GBP,18.242258932112463,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2014,14725129049.1898,5,Lending Value Outstanding,GBP,14.7251290491898,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2014,199260000000.00006,5,Lending Value Outstanding,GBP,199.26000000000005,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2014,13897369831.21643,6,Lending Value Outstanding,GBP,13.89736983121643,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2014,10858829582.216454,6,Lending Value Outstanding,GBP,10.858829582216453,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2014,40269303184.00461,6,Lending Value Outstanding,GBP,40.269303184004606,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2014,6493652039.207808,6,Lending Value Outstanding,GBP,6.493652039207808,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2014,21419821630.13228,6,Lending Value Outstanding,GBP,21.41982163013228,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2014,16220931790.744415,6,Lending Value Outstanding,GBP,16.220931790744416,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2014,25227674235.822132,6,Lending Value Outstanding,GBP,25.227674235822132,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2014,22055989448.180717,6,Lending Value Outstanding,GBP,22.055989448180718,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2014,8980698608.876057,6,Lending Value Outstanding,GBP,8.980698608876057,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2014,18077125377.17275,6,Lending Value Outstanding,GBP,18.07712537717275,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2014,14606604272.4262,6,Lending Value Outstanding,GBP,14.606604272426202,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2014,198107999999.99985,6,Lending Value Outstanding,GBP,198.10799999999983,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2014,13713747310.851513,7,Lending Value Outstanding,GBP,13.713747310851513,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2014,10629780210.20275,7,Lending Value Outstanding,GBP,10.62978021020275,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2014,40265133146.17157,7,Lending Value Outstanding,GBP,40.26513314617157,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2014,6411194657.874577,7,Lending Value Outstanding,GBP,6.411194657874576,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2014,20709521547.300278,7,Lending Value Outstanding,GBP,20.709521547300277,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2014,16032085072.865227,7,Lending Value Outstanding,GBP,16.032085072865225,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2014,24822396062.005585,7,Lending Value Outstanding,GBP,24.822396062005584,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2014,22042866914.27922,7,Lending Value Outstanding,GBP,22.04286691427922,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2014,8874249093.24514,7,Lending Value Outstanding,GBP,8.87424909324514,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2014,17798947687.634155,7,Lending Value Outstanding,GBP,17.798947687634154,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2014,14500078297.569881,7,Lending Value Outstanding,GBP,14.500078297569882,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2014,195799999999.99988,7,Lending Value Outstanding,GBP,195.79999999999987,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2015,13464990788.6273,8,Lending Value Outstanding,GBP,13.4649907886273,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2015,10658767867.412716,8,Lending Value Outstanding,GBP,10.658767867412715,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2015,38645525112.805244,8,Lending Value Outstanding,GBP,38.645525112805245,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2015,6259206471.563808,8,Lending Value Outstanding,GBP,6.259206471563808,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2015,19986533723.460472,8,Lending Value Outstanding,GBP,19.98653372346047,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2015,15675024927.389984,8,Lending Value Outstanding,GBP,15.675024927389984,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2015,24543020595.12929,8,Lending Value Outstanding,GBP,24.543020595129292,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2015,21839856443.011497,8,Lending Value Outstanding,GBP,21.8398564430115,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2015,8921182613.542002,8,Lending Value Outstanding,GBP,8.921182613542001,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2015,17601359317.192814,8,Lending Value Outstanding,GBP,17.601359317192813,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2015,14061677275.647781,8,Lending Value Outstanding,GBP,14.061677275647781,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2015,191657145135.7829,8,Lending Value Outstanding,GBP,191.6571451357829,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2015,13618033362.697968,9,Lending Value Outstanding,GBP,13.618033362697968,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2015,10740150656.26345,9,Lending Value Outstanding,GBP,10.74015065626345,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2015,38321343986.42059,9,Lending Value Outstanding,GBP,38.321343986420594,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2015,6288618402.399591,9,Lending Value Outstanding,GBP,6.2886184023995915,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2015,19926326517.487854,9,Lending Value Outstanding,GBP,19.926326517487855,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2015,15483002972.634338,9,Lending Value Outstanding,GBP,15.483002972634338,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2015,24192113162.280334,9,Lending Value Outstanding,GBP,24.192113162280336,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2015,21718941697.949745,9,Lending Value Outstanding,GBP,21.718941697949745,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2015,8921039744.172913,9,Lending Value Outstanding,GBP,8.921039744172912,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2015,17522496944.666546,9,Lending Value Outstanding,GBP,17.522496944666546,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2015,13982337738.298607,9,Lending Value Outstanding,GBP,13.982337738298607,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2015,190714405185.27194,9,Lending Value Outstanding,GBP,190.71440518527194,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2015,13503835762.764318,10,Lending Value Outstanding,GBP,13.503835762764318,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2015,10834123841.963226,10,Lending Value Outstanding,GBP,10.834123841963226,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2015,38634047722.78231,10,Lending Value Outstanding,GBP,38.63404772278231,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2015,6285465727.695257,10,Lending Value Outstanding,GBP,6.285465727695257,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2015,19901033625.95645,10,Lending Value Outstanding,GBP,19.90103362595645,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2015,15572167802.001898,10,Lending Value Outstanding,GBP,15.572167802001898,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2015,24172309093.548195,10,Lending Value Outstanding,GBP,24.172309093548193,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2015,21561092564.676044,10,Lending Value Outstanding,GBP,21.561092564676045,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2015,8828690436.866367,10,Lending Value Outstanding,GBP,8.828690436866367,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2015,17502731789.196404,10,Lending Value Outstanding,GBP,17.502731789196403,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2015,13977697672.786335,10,Lending Value Outstanding,GBP,13.977697672786334,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2015,190773196040.23682,10,Lending Value Outstanding,GBP,190.77319604023683,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2015,13137517843.067724,11,Lending Value Outstanding,GBP,13.137517843067725,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2015,10651532807.056133,11,Lending Value Outstanding,GBP,10.651532807056133,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2015,37848648576.299995,11,Lending Value Outstanding,GBP,37.84864857629999,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2015,6080276054.298193,11,Lending Value Outstanding,GBP,6.080276054298193,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2015,19433438590.455807,11,Lending Value Outstanding,GBP,19.433438590455808,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2015,15502845968.28622,11,Lending Value Outstanding,GBP,15.50284596828622,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2015,23730945961.946533,11,Lending Value Outstanding,GBP,23.73094596194653,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2015,21073985502.154808,11,Lending Value Outstanding,GBP,21.07398550215481,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2015,8610552426.820332,11,Lending Value Outstanding,GBP,8.610552426820332,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2015,17204756919.09333,11,Lending Value Outstanding,GBP,17.20475691909333,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2015,13938739919.677277,11,Lending Value Outstanding,GBP,13.938739919677277,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2015,187213240569.15634,11,Lending Value Outstanding,GBP,187.21324056915634,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2016,13049013812.59395,12,Lending Value Outstanding,GBP,13.04901381259395,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2016,10590866044.072758,12,Lending Value Outstanding,GBP,10.590866044072758,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2016,37979972672.05573,12,Lending Value Outstanding,GBP,37.97997267205573,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2016,6033357449.815551,12,Lending Value Outstanding,GBP,6.033357449815551,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2016,19338316968.573395,12,Lending Value Outstanding,GBP,19.338316968573395,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2016,15852736637.516449,12,Lending Value Outstanding,GBP,15.852736637516449,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2016,23920175083.926422,12,Lending Value Outstanding,GBP,23.920175083926424,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2016,21340987524.544533,12,Lending Value Outstanding,GBP,21.340987524544534,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2016,8540105152.901274,12,Lending Value Outstanding,GBP,8.540105152901274,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2016,17245309357.011307,12,Lending Value Outstanding,GBP,17.24530935701131,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2016,13919018803.157463,12,Lending Value Outstanding,GBP,13.919018803157464,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2016,187809859506.16882,12,Lending Value Outstanding,GBP,187.80985950616883,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2016,13175174245.89674,13,Lending Value Outstanding,GBP,13.17517424589674,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2016,10498213767.112148,13,Lending Value Outstanding,GBP,10.498213767112148,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2016,37955574024.329254,13,Lending Value Outstanding,GBP,37.95557402432925,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2016,6053924984.767044,13,Lending Value Outstanding,GBP,6.053924984767044,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2016,19268545589.45999,13,Lending Value Outstanding,GBP,19.26854558945999,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2016,15760662607.217396,13,Lending Value Outstanding,GBP,15.760662607217396,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2016,23869103305.67137,13,Lending Value Outstanding,GBP,23.86910330567137,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2016,21389631021.161438,13,Lending Value Outstanding,GBP,21.38963102116144,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2016,8562030761.135153,13,Lending Value Outstanding,GBP,8.562030761135153,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2016,17241956828.98304,13,Lending Value Outstanding,GBP,17.24195682898304,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2016,13981789656.77877,13,Lending Value Outstanding,GBP,13.981789656778771,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2016,187756606792.51233,13,Lending Value Outstanding,GBP,187.75660679251231,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2016,13131281945.87945,14,Lending Value Outstanding,GBP,13.131281945879449,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2016,10629309378.769047,14,Lending Value Outstanding,GBP,10.629309378769047,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2016,38694190113.419876,14,Lending Value Outstanding,GBP,38.69419011341988,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2016,6065127209.703884,14,Lending Value Outstanding,GBP,6.065127209703884,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2016,19144939502.179203,14,Lending Value Outstanding,GBP,19.144939502179202,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2016,15634665053.844036,14,Lending Value Outstanding,GBP,15.634665053844037,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2016,23936880218.18917,14,Lending Value Outstanding,GBP,23.93688021818917,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2016,21415987576.811825,14,Lending Value Outstanding,GBP,21.415987576811826,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2016,8539620118.815522,14,Lending Value Outstanding,GBP,8.539620118815522,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2016,17240182088.01032,14,Lending Value Outstanding,GBP,17.240182088010318,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2016,13788345207.454605,14,Lending Value Outstanding,GBP,13.788345207454604,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2016,188220528413.07693,14,Lending Value Outstanding,GBP,188.22052841307695,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2016,12825453362.777676,15,Lending Value Outstanding,GBP,12.825453362777676,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2016,10354127409.938808,15,Lending Value Outstanding,GBP,10.354127409938808,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2016,38151447986.10739,15,Lending Value Outstanding,GBP,38.15144798610739,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2016,5961835600.981862,15,Lending Value Outstanding,GBP,5.961835600981862,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2016,18828812667.984737,15,Lending Value Outstanding,GBP,18.82881266798474,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2016,15213756900.33014,15,Lending Value Outstanding,GBP,15.21375690033014,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2016,23499739357.314056,15,Lending Value Outstanding,GBP,23.499739357314056,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2016,21095284932.6862,15,Lending Value Outstanding,GBP,21.095284932686198,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2016,8331089466.026173,15,Lending Value Outstanding,GBP,8.331089466026173,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2016,16929176909.2191,15,Lending Value Outstanding,GBP,16.929176909219102,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2016,13504425561.789356,15,Lending Value Outstanding,GBP,13.504425561789356,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2016,184695150155.1555,15,Lending Value Outstanding,GBP,184.6951501551555,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2017,12986498267.514585,16,Lending Value Outstanding,GBP,12.986498267514586,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2017,10409828322.392614,16,Lending Value Outstanding,GBP,10.409828322392615,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2017,37666814096.41802,16,Lending Value Outstanding,GBP,37.66681409641802,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2017,5988458225.618612,16,Lending Value Outstanding,GBP,5.988458225618612,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2017,18867636283.766075,16,Lending Value Outstanding,GBP,18.867636283766075,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2017,15376368008.822422,16,Lending Value Outstanding,GBP,15.376368008822421,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2017,23521999719.822914,16,Lending Value Outstanding,GBP,23.521999719822915,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2017,21268280425.615723,16,Lending Value Outstanding,GBP,21.26828042561572,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2017,8308563089.222113,16,Lending Value Outstanding,GBP,8.308563089222112,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2017,17124317143.029114,16,Lending Value Outstanding,GBP,17.124317143029113,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2017,13577045839.99384,16,Lending Value Outstanding,GBP,13.57704583999384,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2017,185095809422.21603,16,Lending Value Outstanding,GBP,185.09580942221604,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2017,12922972502.989008,17,Lending Value Outstanding,GBP,12.922972502989008,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2017,10375147463.250605,17,Lending Value Outstanding,GBP,10.375147463250604,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2017,35598737539.396805,17,Lending Value Outstanding,GBP,35.59873753939681,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2017,5851167294.111913,17,Lending Value Outstanding,GBP,5.851167294111913,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2017,18375768982.319622,17,Lending Value Outstanding,GBP,18.375768982319624,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2017,14979814433.87215,17,Lending Value Outstanding,GBP,14.97981443387215,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2017,22835533710.809353,17,Lending Value Outstanding,GBP,22.835533710809354,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2017,21026816268.25911,17,Lending Value Outstanding,GBP,21.02681626825911,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2017,8263890872.913929,17,Lending Value Outstanding,GBP,8.26389087291393,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2017,16749476701.19142,17,Lending Value Outstanding,GBP,16.74947670119142,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2017,13387700074.749578,17,Lending Value Outstanding,GBP,13.387700074749578,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2017,180367025843.8635,17,Lending Value Outstanding,GBP,180.3670258438635,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2017,12702070105.062195,18,Lending Value Outstanding,GBP,12.702070105062194,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2017,10254665407.236097,18,Lending Value Outstanding,GBP,10.254665407236097,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2017,35194217183.4631,18,Lending Value Outstanding,GBP,35.194217183463095,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2017,5775205980.417734,18,Lending Value Outstanding,GBP,5.775205980417734,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2017,18158450985.475807,18,Lending Value Outstanding,GBP,18.158450985475806,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2017,14745289720.700615,18,Lending Value Outstanding,GBP,14.745289720700615,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2017,22437443330.41218,18,Lending Value Outstanding,GBP,22.437443330412183,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2017,21085623873.92077,18,Lending Value Outstanding,GBP,21.08562387392077,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2017,8207740568.879013,18,Lending Value Outstanding,GBP,8.207740568879013,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2017,16366627698.815529,18,Lending Value Outstanding,GBP,16.366627698815527,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2017,13088585006.086754,18,Lending Value Outstanding,GBP,13.088585006086754,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2017,178015919860.4698,18,Lending Value Outstanding,GBP,178.01591986046978,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2017,12276166609.773022,19,Lending Value Outstanding,GBP,12.276166609773021,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2017,9962490001.027431,19,Lending Value Outstanding,GBP,9.962490001027431,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2017,34663922153.76582,19,Lending Value Outstanding,GBP,34.663922153765824,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2017,5656650702.1498375,19,Lending Value Outstanding,GBP,5.656650702149838,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2017,17782901902.134834,19,Lending Value Outstanding,GBP,17.782901902134835,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2017,14865110618.981388,19,Lending Value Outstanding,GBP,14.865110618981388,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2017,21733828122.621952,19,Lending Value Outstanding,GBP,21.73382812262195,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2017,20752457703.589363,19,Lending Value Outstanding,GBP,20.752457703589364,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2017,7908365552.023998,19,Lending Value Outstanding,GBP,7.908365552023998,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2017,16034258692.36449,19,Lending Value Outstanding,GBP,16.03425869236449,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2017,12681987198.000198,19,Lending Value Outstanding,GBP,12.681987198000199,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2017,174318139256.43234,19,Lending Value Outstanding,GBP,174.31813925643235,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2018,12495274237.109673,20,Lending Value Outstanding,GBP,12.495274237109673,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2018,10136293432.586105,20,Lending Value Outstanding,GBP,10.136293432586106,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2018,39141868615.96626,20,Lending Value Outstanding,GBP,39.14186861596626,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2018,5813301732.295592,20,Lending Value Outstanding,GBP,5.813301732295592,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2018,18056415507.09037,20,Lending Value Outstanding,GBP,18.05641550709037,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2018,15435582101.568531,20,Lending Value Outstanding,GBP,15.435582101568531,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2018,22527626088.523277,20,Lending Value Outstanding,GBP,22.527626088523277,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2018,21269054408.58758,20,Lending Value Outstanding,GBP,21.269054408587582,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2018,8129782876.099798,20,Lending Value Outstanding,GBP,8.129782876099798,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2018,16547603405.274776,20,Lending Value Outstanding,GBP,16.547603405274778,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2018,12983334781.864311,20,Lending Value Outstanding,GBP,12.983334781864311,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2018,182536137186.96628,20,Lending Value Outstanding,GBP,182.53613718696627,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2018,12611285864.96918,21,Lending Value Outstanding,GBP,12.61128586496918,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2018,10077539996.901247,21,Lending Value Outstanding,GBP,10.077539996901248,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2018,38428909312.50781,21,Lending Value Outstanding,GBP,38.42890931250781,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2018,5770211875.496082,21,Lending Value Outstanding,GBP,5.7702118754960825,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2018,17886368484.216545,21,Lending Value Outstanding,GBP,17.886368484216543,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2018,15427608511.853792,21,Lending Value Outstanding,GBP,15.427608511853792,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2018,22546598003.806755,21,Lending Value Outstanding,GBP,22.546598003806753,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2018,21000166643.67832,21,Lending Value Outstanding,GBP,21.000166643678323,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2018,8257242419.194538,21,Lending Value Outstanding,GBP,8.257242419194538,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2018,16173491231.46117,21,Lending Value Outstanding,GBP,16.17349123146117,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2018,12754454775.89968,21,Lending Value Outstanding,GBP,12.75445477589968,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2018,180933877119.9851,21,Lending Value Outstanding,GBP,180.9338771199851,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2018,12614686136.261007,22,Lending Value Outstanding,GBP,12.614686136261007,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2018,9975266933.455572,22,Lending Value Outstanding,GBP,9.975266933455572,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2018,38946101343.77733,22,Lending Value Outstanding,GBP,38.94610134377733,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2018,5808030390.878559,22,Lending Value Outstanding,GBP,5.808030390878559,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2018,17849717846.890457,22,Lending Value Outstanding,GBP,17.849717846890456,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2018,15271889885.925592,22,Lending Value Outstanding,GBP,15.271889885925592,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2018,22513911862.12318,22,Lending Value Outstanding,GBP,22.51391186212318,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2018,20832188546.65274,22,Lending Value Outstanding,GBP,20.83218854665274,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2018,8220652096.005936,22,Lending Value Outstanding,GBP,8.220652096005935,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2018,16291328294.104628,22,Lending Value Outstanding,GBP,16.291328294104627,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2018,13053757036.9225,22,Lending Value Outstanding,GBP,13.0537570369225,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2018,181377530372.9975,22,Lending Value Outstanding,GBP,181.37753037299748,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2018,12427301718.005966,23,Lending Value Outstanding,GBP,12.427301718005966,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2018,9889706578.040495,23,Lending Value Outstanding,GBP,9.889706578040496,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2018,39033459143.45882,23,Lending Value Outstanding,GBP,39.03345914345881,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2018,5719284265.14864,23,Lending Value Outstanding,GBP,5.71928426514864,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2018,17387644878.929054,23,Lending Value Outstanding,GBP,17.387644878929056,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2018,15100769822.105518,23,Lending Value Outstanding,GBP,15.100769822105518,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2018,22120547254.31031,23,Lending Value Outstanding,GBP,22.12054725431031,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2018,20568921724.02282,23,Lending Value Outstanding,GBP,20.568921724022818,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2018,8210997934.618704,23,Lending Value Outstanding,GBP,8.210997934618703,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2018,16081072244.555939,23,Lending Value Outstanding,GBP,16.081072244555937,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2018,13018940543.347807,23,Lending Value Outstanding,GBP,13.018940543347806,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2018,179558646106.54407,23,Lending Value Outstanding,GBP,179.55864610654407,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2019,12428280763.492035,24,Lending Value Outstanding,GBP,12.428280763492035,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2019,9890229569.305521,24,Lending Value Outstanding,GBP,9.890229569305522,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2019,38544758452.95881,24,Lending Value Outstanding,GBP,38.54475845295881,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2019,5739463955.043011,24,Lending Value Outstanding,GBP,5.739463955043011,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2019,17177023850.170275,24,Lending Value Outstanding,GBP,17.177023850170276,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2019,15327125851.031246,24,Lending Value Outstanding,GBP,15.327125851031246,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2019,22044799365.19268,24,Lending Value Outstanding,GBP,22.04479936519268,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2019,20612740945.38584,24,Lending Value Outstanding,GBP,20.61274094538584,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2019,8184755926.318617,24,Lending Value Outstanding,GBP,8.184755926318617,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2019,16014097386.742008,24,Lending Value Outstanding,GBP,16.01409738674201,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2019,13064983541.594498,24,Lending Value Outstanding,GBP,13.064983541594497,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2019,179028259607.23453,24,Lending Value Outstanding,GBP,179.02825960723453,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2019,12464949908.458946,25,Lending Value Outstanding,GBP,12.464949908458946,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2019,9852237561.111324,25,Lending Value Outstanding,GBP,9.852237561111325,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2019,38760679420.79186,25,Lending Value Outstanding,GBP,38.76067942079186,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2019,5746816816.614361,25,Lending Value Outstanding,GBP,5.746816816614361,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2019,17038540084.732582,25,Lending Value Outstanding,GBP,17.03854008473258,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2019,15196692325.52322,25,Lending Value Outstanding,GBP,15.19669232552322,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2019,22217301922.99592,25,Lending Value Outstanding,GBP,22.21730192299592,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2019,20633506314.712303,25,Lending Value Outstanding,GBP,20.633506314712303,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2019,8144873749.937462,25,Lending Value Outstanding,GBP,8.144873749937462,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2019,15917850273.314346,25,Lending Value Outstanding,GBP,15.917850273314347,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2019,12997852341.772816,25,Lending Value Outstanding,GBP,12.997852341772816,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2019,178971300719.96515,25,Lending Value Outstanding,GBP,178.97130071996514,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2019,12549677173.326649,26,Lending Value Outstanding,GBP,12.549677173326648,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2019,9863583548.823761,26,Lending Value Outstanding,GBP,9.863583548823762,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2019,37782428320.30277,26,Lending Value Outstanding,GBP,37.78242832030277,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2019,5736679778.06021,26,Lending Value Outstanding,GBP,5.736679778060211,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2019,16891819176.229565,26,Lending Value Outstanding,GBP,16.891819176229564,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2019,15227091723.269283,26,Lending Value Outstanding,GBP,15.227091723269284,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2019,22249633192.904053,26,Lending Value Outstanding,GBP,22.249633192904053,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2019,20579727738.323326,26,Lending Value Outstanding,GBP,20.579727738323324,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2019,8097297957.999992,26,Lending Value Outstanding,GBP,8.097297957999992,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2019,15711685827.64415,26,Lending Value Outstanding,GBP,15.71168582764415,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2019,12768626218.457554,26,Lending Value Outstanding,GBP,12.768626218457554,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2019,177458250655.3413,26,Lending Value Outstanding,GBP,177.45825065534132,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2019,12294181821.070055,27,Lending Value Outstanding,GBP,12.294181821070055,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2019,9700392118.071663,27,Lending Value Outstanding,GBP,9.700392118071663,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2019,36983805638.32603,27,Lending Value Outstanding,GBP,36.983805638326025,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2019,5530724553.841181,27,Lending Value Outstanding,GBP,5.530724553841181,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2019,16741610211.517368,27,Lending Value Outstanding,GBP,16.74161021151737,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2019,15028519277.077118,27,Lending Value Outstanding,GBP,15.028519277077118,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2019,21792675717.868668,27,Lending Value Outstanding,GBP,21.79267571786867,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2019,20287024178.263374,27,Lending Value Outstanding,GBP,20.287024178263373,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2019,7887794153.26548,27,Lending Value Outstanding,GBP,7.88779415326548,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2019,15634180786.427979,27,Lending Value Outstanding,GBP,15.63418078642798,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2019,12484193023.008587,27,Lending Value Outstanding,GBP,12.484193023008586,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2019,174365101478.7375,27,Lending Value Outstanding,GBP,174.3651014787375,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2020,12376982890.953045,28,Lending Value Outstanding,GBP,12.376982890953045,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2020,9424054072.399744,28,Lending Value Outstanding,GBP,9.424054072399745,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2020,36722930176.93762,28,Lending Value Outstanding,GBP,36.72293017693762,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2020,5528963822.099597,28,Lending Value Outstanding,GBP,5.528963822099597,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2020,16630231109.894646,28,Lending Value Outstanding,GBP,16.630231109894645,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2020,14938107605.705107,28,Lending Value Outstanding,GBP,14.938107605705106,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2020,21815061181.71512,28,Lending Value Outstanding,GBP,21.81506118171512,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2020,19699667009.762787,28,Lending Value Outstanding,GBP,19.699667009762788,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2020,7886181990.69072,28,Lending Value Outstanding,GBP,7.886181990690719,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2020,15605504263.610134,28,Lending Value Outstanding,GBP,15.605504263610134,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2020,12316635436.483175,28,Lending Value Outstanding,GBP,12.316635436483175,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2020,172944319560.2517,28,Lending Value Outstanding,GBP,172.9443195602517,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2020,16053660810.341951,29,Lending Value Outstanding,GBP,16.053660810341952,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2020,12702214028.864464,29,Lending Value Outstanding,GBP,12.702214028864464,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2020,50712463752.20146,29,Lending Value Outstanding,GBP,50.712463752201465,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2020,7398270823.52886,29,Lending Value Outstanding,GBP,7.39827082352886,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2020,23005945598.022438,29,Lending Value Outstanding,GBP,23.00594559802244,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2020,18134045088.7726,29,Lending Value Outstanding,GBP,18.1340450887726,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2020,30112816322.349968,29,Lending Value Outstanding,GBP,30.112816322349968,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2020,24658146966.343796,29,Lending Value Outstanding,GBP,24.658146966343796,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2020,9621790396.891815,29,Lending Value Outstanding,GBP,9.621790396891814,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2020,20463656379.010468,29,Lending Value Outstanding,GBP,20.463656379010466,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2020,16500724538.774769,29,Lending Value Outstanding,GBP,16.50072453877477,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2020,229363734705.1026,29,Lending Value Outstanding,GBP,229.3637347051026,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2020,17013701515.981068,30,Lending Value Outstanding,GBP,17.01370151598107,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2020,13822151668.227882,30,Lending Value Outstanding,GBP,13.822151668227882,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2020,55488731618.88601,30,Lending Value Outstanding,GBP,55.48873161888601,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2020,7898058792.769875,30,Lending Value Outstanding,GBP,7.898058792769874,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2020,24627918356.47448,30,Lending Value Outstanding,GBP,24.62791835647448,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2020,19191163049.73181,30,Lending Value Outstanding,GBP,19.191163049731813,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2020,32709298717.77623,30,Lending Value Outstanding,GBP,32.70929871777623,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2020,26302154916.559,30,Lending Value Outstanding,GBP,26.302154916558997,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2020,10112367721.362457,30,Lending Value Outstanding,GBP,10.112367721362457,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2020,21848711955.160515,30,Lending Value Outstanding,GBP,21.848711955160514,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2020,17727718010.81359,30,Lending Value Outstanding,GBP,17.72771801081359,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2020,246741976323.74292,30,Lending Value Outstanding,GBP,246.74197632374293,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2020,17143161578.33923,31,Lending Value Outstanding,GBP,17.143161578339228,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2020,14018622616.556376,31,Lending Value Outstanding,GBP,14.018622616556376,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2020,56564533528.70767,31,Lending Value Outstanding,GBP,56.56453352870767,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2020,8010392897.346218,31,Lending Value Outstanding,GBP,8.010392897346218,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2020,24975158451.957264,31,Lending Value Outstanding,GBP,24.975158451957263,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2020,21639474545.24893,31,Lending Value Outstanding,GBP,21.63947454524893,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2020,33174061835.73375,31,Lending Value Outstanding,GBP,33.17406183573375,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2020,26625402801.80741,31,Lending Value Outstanding,GBP,26.62540280180741,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2020,10256666548.791851,31,Lending Value Outstanding,GBP,10.25666654879185,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2020,22150004562.810295,31,Lending Value Outstanding,GBP,22.150004562810295,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2020,17987214352.432426,31,Lending Value Outstanding,GBP,17.987214352432428,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2020,252544693719.7314,31,Lending Value Outstanding,GBP,252.5446937197314,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q1 2021,17429596712.556137,32,Lending Value Outstanding,GBP,17.429596712556137,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q1 2021,14229696652.01128,32,Lending Value Outstanding,GBP,14.22969665201128,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q1 2021,57943340229.78274,32,Lending Value Outstanding,GBP,57.943340229782734,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q1 2021,8114285835.933929,32,Lending Value Outstanding,GBP,8.114285835933929,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q1 2021,25601058439.78978,32,Lending Value Outstanding,GBP,25.601058439789778,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q1 2021,19841152827.333702,32,Lending Value Outstanding,GBP,19.8411528273337,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q1 2021,33878383801.754295,32,Lending Value Outstanding,GBP,33.878383801754296,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q1 2021,27045031927.417915,32,Lending Value Outstanding,GBP,27.045031927417917,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q1 2021,10373738820.455341,32,Lending Value Outstanding,GBP,10.37373882045534,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q1 2021,22583720357.021088,32,Lending Value Outstanding,GBP,22.583720357021086,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q1 2021,18396649695.86695,32,Lending Value Outstanding,GBP,18.39664969586695,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q1 2021,255436655299.92316,32,Lending Value Outstanding,GBP,255.43665529992316,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q2 2021,17075153642.747543,33,Lending Value Outstanding,GBP,17.075153642747544,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q2 2021,13789546123.659832,33,Lending Value Outstanding,GBP,13.789546123659832,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q2 2021,56033922344.09099,33,Lending Value Outstanding,GBP,56.03392234409099,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q2 2021,8051113286.692255,33,Lending Value Outstanding,GBP,8.051113286692255,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q2 2021,24938370001.096535,33,Lending Value Outstanding,GBP,24.938370001096533,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q2 2021,19475420511.51101,33,Lending Value Outstanding,GBP,19.475420511511008,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q2 2021,32903354951.282898,33,Lending Value Outstanding,GBP,32.9033549512829,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q2 2021,25929569210.908688,33,Lending Value Outstanding,GBP,25.92956921090869,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q2 2021,10172096316.763433,33,Lending Value Outstanding,GBP,10.172096316763433,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q2 2021,22027875264.880646,33,Lending Value Outstanding,GBP,22.027875264880645,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q2 2021,17930376187.45974,33,Lending Value Outstanding,GBP,17.93037618745974,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q2 2021,248326797841.09357,33,Lending Value Outstanding,GBP,248.32679784109357,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q3 2021,16423937623.385405,34,Lending Value Outstanding,GBP,16.423937623385406,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q3 2021,13404104424.810682,34,Lending Value Outstanding,GBP,13.404104424810683,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q3 2021,54427422469.239624,34,Lending Value Outstanding,GBP,54.42742246923962,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q3 2021,7697893427.721108,34,Lending Value Outstanding,GBP,7.697893427721109,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q3 2021,23752580981.37454,34,Lending Value Outstanding,GBP,23.75258098137454,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q3 2021,19027155474.6352,34,Lending Value Outstanding,GBP,19.0271554746352,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q3 2021,31762733549.047127,34,Lending Value Outstanding,GBP,31.762733549047127,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q3 2021,25051020061.77723,34,Lending Value Outstanding,GBP,25.05102006177723,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q3 2021,9947031636.590744,34,Lending Value Outstanding,GBP,9.947031636590744,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q3 2021,21394214649.9093,34,Lending Value Outstanding,GBP,21.3942146499093,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q3 2021,17399264094.492966,34,Lending Value Outstanding,GBP,17.399264094492967,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q3 2021,240287358392.98392,34,Lending Value Outstanding,GBP,240.28735839298392,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,Q4 2021,15707955100.514137,35,Lending Value Outstanding,GBP,15.707955100514138,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,Q4 2021,12715125622.808895,35,Lending Value Outstanding,GBP,12.715125622808895,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,Q4 2021,52305779700.81773,35,Lending Value Outstanding,GBP,52.30577970081773,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,Q4 2021,7242619729.405461,35,Lending Value Outstanding,GBP,7.242619729405462,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,Q4 2021,22385786346.90728,35,Lending Value Outstanding,GBP,22.38578634690728,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,Q4 2021,18180407434.578083,35,Lending Value Outstanding,GBP,18.180407434578083,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,Q4 2021,30251717708.885376,35,Lending Value Outstanding,GBP,30.251717708885376,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,Q4 2021,24039093580.999634,35,Lending Value Outstanding,GBP,24.039093580999634,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,Q4 2021,9604439291.771065,35,Lending Value Outstanding,GBP,9.604439291771065,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,Q4 2021,20246035922.09346,35,Lending Value Outstanding,GBP,20.24603592209346,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,Q4 2021,16450153947.920582,35,Lending Value Outstanding,GBP,16.450153947920583,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,Q4 2021,229129114386.7017,35,Lending Value Outstanding,GBP,229.1291143867017,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H1 2022,15050520737.579227,36,Lending Value Outstanding,GBP,15.050520737579227,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H1 2022,12164225004.921772,36,Lending Value Outstanding,GBP,12.164225004921772,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H1 2022,48786848655.22352,36,Lending Value Outstanding,GBP,48.786848655223515,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H1 2022,6956970060.735031,36,Lending Value Outstanding,GBP,6.956970060735031,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H1 2022,21149064724.22734,36,Lending Value Outstanding,GBP,21.14906472422734,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H1 2022,17264715383.99694,36,Lending Value Outstanding,GBP,17.26471538399694,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H1 2022,28537181288.3352,36,Lending Value Outstanding,GBP,28.5371812883352,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H1 2022,23000635845.770897,36,Lending Value Outstanding,GBP,23.000635845770898,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H1 2022,9179245040.95079,36,Lending Value Outstanding,GBP,9.179245040950791,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H1 2022,19129678511.06406,36,Lending Value Outstanding,GBP,19.12967851106406,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H1 2022,15395461304.302235,36,Lending Value Outstanding,GBP,15.395461304302234,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H1 2022,216614546557.10703,36,Lending Value Outstanding,GBP,216.61454655710702,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H2 2022,14031536260.02264,37,Lending Value Outstanding,GBP,14.03153626002264,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H2 2022,11390504853.264122,37,Lending Value Outstanding,GBP,11.390504853264122,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H2 2022,45561559783.44954,37,Lending Value Outstanding,GBP,45.56155978344954,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H2 2022,6362893617.893047,37,Lending Value Outstanding,GBP,6.3628936178930475,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H2 2022,19904610228.281746,37,Lending Value Outstanding,GBP,19.904610228281747,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H2 2022,16205641744.1119,37,Lending Value Outstanding,GBP,16.2056417441119,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H2 2022,26509668547.991516,37,Lending Value Outstanding,GBP,26.509668547991517,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H2 2022,21677040743.433388,37,Lending Value Outstanding,GBP,21.677040743433388,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H2 2022,8590258906.985996,37,Lending Value Outstanding,GBP,8.590258906985996,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H2 2022,18073087360.937424,37,Lending Value Outstanding,GBP,18.073087360937425,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H2 2022,14481891582.429966,37,Lending Value Outstanding,GBP,14.481891582429967,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H2 2022,202788693628.80127,37,Lending Value Outstanding,GBP,202.78869362880127,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H1 2023,13402721978.682976,38,Lending Value Outstanding,GBP,13.402721978682976,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H1 2023,10816083022.334011,38,Lending Value Outstanding,GBP,10.816083022334011,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H1 2023,42894155389.49114,38,Lending Value Outstanding,GBP,42.89415538949114,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H1 2023,5878028132.478003,38,Lending Value Outstanding,GBP,5.878028132478002,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H1 2023,18754917271.47479,38,Lending Value Outstanding,GBP,18.75491727147479,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H1 2023,15386823760.98267,38,Lending Value Outstanding,GBP,15.38682376098267,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H1 2023,25089268797.18226,38,Lending Value Outstanding,GBP,25.08926879718226,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H1 2023,20794094498.875237,38,Lending Value Outstanding,GBP,20.794094498875236,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H1 2023,8221605552.554737,38,Lending Value Outstanding,GBP,8.221605552554736,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H1 2023,17206796166.148453,38,Lending Value Outstanding,GBP,17.206796166148454,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H1 2023,13657866745.943596,38,Lending Value Outstanding,GBP,13.657866745943595,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H1 2023,192102361316.14786,38,Lending Value Outstanding,GBP,192.10236131614786,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H2 2023,12657058940.699955,39,Lending Value Outstanding,GBP,12.657058940699955,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H2 2023,10233331858.514687,39,Lending Value Outstanding,GBP,10.233331858514687,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H2 2023,40642954083.15912,39,Lending Value Outstanding,GBP,40.64295408315912,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H2 2023,5481414969.774925,39,Lending Value Outstanding,GBP,5.481414969774925,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H2 2023,17585570941.61448,39,Lending Value Outstanding,GBP,17.585570941614478,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H2 2023,14568880653.333584,39,Lending Value Outstanding,GBP,14.568880653333585,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H2 2023,23721490331.491276,39,Lending Value Outstanding,GBP,23.721490331491275,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H2 2023,19829845472.550415,39,Lending Value Outstanding,GBP,19.829845472550414,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H2 2023,8109076241.946971,39,Lending Value Outstanding,GBP,8.10907624194697,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H2 2023,16284616007.593153,39,Lending Value Outstanding,GBP,16.284616007593154,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H2 2023,12846677632.197962,39,Lending Value Outstanding,GBP,12.846677632197961,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H2 2023,181960917132.87653,39,Lending Value Outstanding,GBP,181.96091713287652,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H1 2024,12173699597.548176,40,Lending Value Outstanding,GBP,12.173699597548175,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H1 2024,10110140803.290949,40,Lending Value Outstanding,GBP,10.11014080329095,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H1 2024,37251365323.7023,40,Lending Value Outstanding,GBP,37.2513653237023,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H1 2024,5207093765.238818,40,Lending Value Outstanding,GBP,5.2070937652388185,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H1 2024,16223224389.859333,40,Lending Value Outstanding,GBP,16.223224389859332,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H1 2024,15939804847.087343,40,Lending Value Outstanding,GBP,15.939804847087343,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H1 2024,22471507431.675434,40,Lending Value Outstanding,GBP,22.471507431675434,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H1 2024,22017697533.492416,40,Lending Value Outstanding,GBP,22.017697533492417,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H1 2024,7962708162.779297,40,Lending Value Outstanding,GBP,7.962708162779297,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H1 2024,15673409821.213556,40,Lending Value Outstanding,GBP,15.673409821213557,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H1 2024,12642330637.664108,40,Lending Value Outstanding,GBP,12.642330637664108,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H1 2024,177672982313.55173,40,Lending Value Outstanding,GBP,177.67298231355173,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H2 2024,11455253866.83495,41,Lending Value Outstanding,GBP,11.45525386683495,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H2 2024,9445106848.707977,41,Lending Value Outstanding,GBP,9.445106848707978,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H2 2024,37953179354.35227,41,Lending Value Outstanding,GBP,37.95317935435227,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H2 2024,5140698881.124958,41,Lending Value Outstanding,GBP,5.140698881124958,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H2 2024,16699655865.159302,41,Lending Value Outstanding,GBP,16.6996558651593,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H2 2024,15813575473.126522,41,Lending Value Outstanding,GBP,15.813575473126521,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H2 2024,21379995679.418472,41,Lending Value Outstanding,GBP,21.37999567941847,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H2 2024,18830380860.45675,41,Lending Value Outstanding,GBP,18.83038086045675,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H2 2024,7709295967.613199,41,Lending Value Outstanding,GBP,7.709295967613199,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H2 2024,14952820616.158052,41,Lending Value Outstanding,GBP,14.952820616158052,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H2 2024,11715242562.799545,41,Lending Value Outstanding,GBP,11.715242562799546,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H2 2024,171095205975.75198,41,Lending Value Outstanding,GBP,171.09520597575198,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True
+East,H2 2025,11079619619.07919,42,Lending Value Outstanding,GBP,11.079619619079189,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+East Midlands,H2 2025,9464681627.916714,42,Lending Value Outstanding,GBP,9.464681627916713,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+London,H2 2025,37227853451.63948,42,Lending Value Outstanding,GBP,37.22785345163948,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North East,H2 2025,4947761161.536459,42,Lending Value Outstanding,GBP,4.947761161536459,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+North West,H2 2025,16063647945.867527,42,Lending Value Outstanding,GBP,16.063647945867526,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Scotland,H2 2025,15034923252.130291,42,Lending Value Outstanding,GBP,15.034923252130291,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South East,H2 2025,20481399217.90944,42,Lending Value Outstanding,GBP,20.481399217909438,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+South West,H2 2025,18489957264.782448,42,Lending Value Outstanding,GBP,18.489957264782447,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Wales,H2 2025,7405387510.226412,42,Lending Value Outstanding,GBP,7.4053875102264115,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+West Midlands,H2 2025,14357344953.837502,42,Lending Value Outstanding,GBP,14.3573449538375,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Yorkshire and The Humber,H2 2025,11723098196.347622,42,Lending Value Outstanding,GBP,11.723098196347621,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Primary,False
+Total Great Britain,H2 2025,166275674201.27307,42,Lending Value Outstanding,GBP,166.27567420127306,Quarterly until Q4 2021; half-yearly from H1 2022,Great Britain,Secondary,True

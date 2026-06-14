@@ -1,0 +1,79 @@
+Series,Reporting Period,Reporting Date,Period Sort,Value,Metric,Frequency,Coverage,Axis,Is Total
+East,2019,2019-12-31,2019,30470.0,Deaths,Annual,United Kingdom,Primary,False
+East Midlands,2019,2019-12-31,2019,19095.0,Deaths,Annual,United Kingdom,Primary,False
+London,2019,2019-12-31,2019,67920.0,Deaths,Annual,United Kingdom,Primary,False
+North East,2019,2019-12-31,2019,8520.0,Deaths,Annual,United Kingdom,Primary,False
+North West,2019,2019-12-31,2019,33580.0,Deaths,Annual,United Kingdom,Primary,False
+Northern Ireland,2019,2019-12-31,2019,4790.0,Deaths,Annual,United Kingdom,Primary,False
+Scotland,2019,2019-12-31,2019,18310.0,Deaths,Annual,United Kingdom,Primary,False
+South East,2019,2019-12-31,2019,44030.0,Deaths,Annual,United Kingdom,Primary,False
+South West,2019,2019-12-31,2019,21640.0,Deaths,Annual,United Kingdom,Primary,False
+Wales,2019,2019-12-31,2019,10380.0,Deaths,Annual,United Kingdom,Primary,False
+West Midlands,2019,2019-12-31,2019,25130.0,Deaths,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2019,2019-12-31,2019,19630.0,Deaths,Annual,United Kingdom,Primary,False
+Total UK,2019,2019-12-31,2019,303495.0,Deaths,Annual,United Kingdom,Secondary,True
+East,2020,2020-12-31,2020,28950.0,Deaths,Annual,United Kingdom,Primary,False
+East Midlands,2020,2020-12-31,2020,19260.0,Deaths,Annual,United Kingdom,Primary,False
+London,2020,2020-12-31,2020,69065.0,Deaths,Annual,United Kingdom,Primary,False
+North East,2020,2020-12-31,2020,7575.0,Deaths,Annual,United Kingdom,Primary,False
+North West,2020,2020-12-31,2020,30255.0,Deaths,Annual,United Kingdom,Primary,False
+Northern Ireland,2020,2020-12-31,2020,4130.0,Deaths,Annual,United Kingdom,Primary,False
+Scotland,2020,2020-12-31,2020,18270.0,Deaths,Annual,United Kingdom,Primary,False
+South East,2020,2020-12-31,2020,44470.0,Deaths,Annual,United Kingdom,Primary,False
+South West,2020,2020-12-31,2020,20580.0,Deaths,Annual,United Kingdom,Primary,False
+Wales,2020,2020-12-31,2020,10185.0,Deaths,Annual,United Kingdom,Primary,False
+West Midlands,2020,2020-12-31,2020,28585.0,Deaths,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2020,2020-12-31,2020,19150.0,Deaths,Annual,United Kingdom,Primary,False
+Total UK,2020,2020-12-31,2020,300475.0,Deaths,Annual,United Kingdom,Secondary,True
+East,2021,2021-12-31,2021,31355.0,Deaths,Annual,United Kingdom,Primary,False
+East Midlands,2021,2021-12-31,2021,21655.0,Deaths,Annual,United Kingdom,Primary,False
+London,2021,2021-12-31,2021,69155.0,Deaths,Annual,United Kingdom,Primary,False
+North East,2021,2021-12-31,2021,8625.0,Deaths,Annual,United Kingdom,Primary,False
+North West,2021,2021-12-31,2021,34310.0,Deaths,Annual,United Kingdom,Primary,False
+Northern Ireland,2021,2021-12-31,2021,5015.0,Deaths,Annual,United Kingdom,Primary,False
+Scotland,2021,2021-12-31,2021,19785.0,Deaths,Annual,United Kingdom,Primary,False
+South East,2021,2021-12-31,2021,48715.0,Deaths,Annual,United Kingdom,Primary,False
+South West,2021,2021-12-31,2021,23430.0,Deaths,Annual,United Kingdom,Primary,False
+Wales,2021,2021-12-31,2021,12240.0,Deaths,Annual,United Kingdom,Primary,False
+West Midlands,2021,2021-12-31,2021,31865.0,Deaths,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2021,2021-12-31,2021,22345.0,Deaths,Annual,United Kingdom,Primary,False
+Total UK,2021,2021-12-31,2021,328495.0,Deaths,Annual,United Kingdom,Secondary,True
+East,2022,2022-12-31,2022,32990.0,Deaths,Annual,United Kingdom,Primary,False
+East Midlands,2022,2022-12-31,2022,26560.0,Deaths,Annual,United Kingdom,Primary,False
+London,2022,2022-12-31,2022,76410.0,Deaths,Annual,United Kingdom,Primary,False
+North East,2022,2022-12-31,2022,9595.0,Deaths,Annual,United Kingdom,Primary,False
+North West,2022,2022-12-31,2022,37080.0,Deaths,Annual,United Kingdom,Primary,False
+Northern Ireland,2022,2022-12-31,2022,5125.0,Deaths,Annual,United Kingdom,Primary,False
+Scotland,2022,2022-12-31,2022,19925.0,Deaths,Annual,United Kingdom,Primary,False
+South East,2022,2022-12-31,2022,49515.0,Deaths,Annual,United Kingdom,Primary,False
+South West,2022,2022-12-31,2022,24980.0,Deaths,Annual,United Kingdom,Primary,False
+Wales,2022,2022-12-31,2022,11930.0,Deaths,Annual,United Kingdom,Primary,False
+West Midlands,2022,2022-12-31,2022,30570.0,Deaths,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2022,2022-12-31,2022,23995.0,Deaths,Annual,United Kingdom,Primary,False
+Total UK,2022,2022-12-31,2022,348675.0,Deaths,Annual,United Kingdom,Secondary,True
+East,2023,2023-12-31,2023,29415.0,Deaths,Annual,United Kingdom,Primary,False
+East Midlands,2023,2023-12-31,2023,21405.0,Deaths,Annual,United Kingdom,Primary,False
+London,2023,2023-12-31,2023,65175.0,Deaths,Annual,United Kingdom,Primary,False
+North East,2023,2023-12-31,2023,8980.0,Deaths,Annual,United Kingdom,Primary,False
+North West,2023,2023-12-31,2023,33460.0,Deaths,Annual,United Kingdom,Primary,False
+Northern Ireland,2023,2023-12-31,2023,4970.0,Deaths,Annual,United Kingdom,Primary,False
+Scotland,2023,2023-12-31,2023,17370.0,Deaths,Annual,United Kingdom,Primary,False
+South East,2023,2023-12-31,2023,42320.0,Deaths,Annual,United Kingdom,Primary,False
+South West,2023,2023-12-31,2023,22770.0,Deaths,Annual,United Kingdom,Primary,False
+Wales,2023,2023-12-31,2023,11440.0,Deaths,Annual,United Kingdom,Primary,False
+West Midlands,2023,2023-12-31,2023,28925.0,Deaths,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2023,2023-12-31,2023,23450.0,Deaths,Annual,United Kingdom,Primary,False
+Total UK,2023,2023-12-31,2023,309680.0,Deaths,Annual,United Kingdom,Secondary,True
+East,2024,2024-12-31,2024,26550.0,Deaths,Annual,United Kingdom,Primary,False
+East Midlands,2024,2024-12-31,2024,19280.0,Deaths,Annual,United Kingdom,Primary,False
+London,2024,2024-12-31,2024,61245.0,Deaths,Annual,United Kingdom,Primary,False
+North East,2024,2024-12-31,2024,7850.0,Deaths,Annual,United Kingdom,Primary,False
+North West,2024,2024-12-31,2024,29725.0,Deaths,Annual,United Kingdom,Primary,False
+Northern Ireland,2024,2024-12-31,2024,4790.0,Deaths,Annual,United Kingdom,Primary,False
+Scotland,2024,2024-12-31,2024,16140.0,Deaths,Annual,United Kingdom,Primary,False
+South East,2024,2024-12-31,2024,39200.0,Deaths,Annual,United Kingdom,Primary,False
+South West,2024,2024-12-31,2024,21250.0,Deaths,Annual,United Kingdom,Primary,False
+Wales,2024,2024-12-31,2024,9710.0,Deaths,Annual,United Kingdom,Primary,False
+West Midlands,2024,2024-12-31,2024,24255.0,Deaths,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2024,2024-12-31,2024,20375.0,Deaths,Annual,United Kingdom,Primary,False
+Total UK,2024,2024-12-31,2024,280370.0,Deaths,Annual,United Kingdom,Secondary,True

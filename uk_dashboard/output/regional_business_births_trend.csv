@@ -1,0 +1,79 @@
+Series,Reporting Period,Reporting Date,Period Sort,Value,Metric,Frequency,Coverage,Axis,Is Total
+East,2019,2019-12-31,2019,33995.0,Births,Annual,United Kingdom,Primary,False
+East Midlands,2019,2019-12-31,2019,23215.0,Births,Annual,United Kingdom,Primary,False
+London,2019,2019-12-31,2019,88550.0,Births,Annual,United Kingdom,Primary,False
+North East,2019,2019-12-31,2019,9445.0,Births,Annual,United Kingdom,Primary,False
+North West,2019,2019-12-31,2019,36805.0,Births,Annual,United Kingdom,Primary,False
+Northern Ireland,2019,2019-12-31,2019,6045.0,Births,Annual,United Kingdom,Primary,False
+Scotland,2019,2019-12-31,2019,20680.0,Births,Annual,United Kingdom,Primary,False
+South East,2019,2019-12-31,2019,51560.0,Births,Annual,United Kingdom,Primary,False
+South West,2019,2019-12-31,2019,23940.0,Births,Annual,United Kingdom,Primary,False
+Wales,2019,2019-12-31,2019,11745.0,Births,Annual,United Kingdom,Primary,False
+West Midlands,2019,2019-12-31,2019,34440.0,Births,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2019,2019-12-31,2019,23405.0,Births,Annual,United Kingdom,Primary,False
+Total UK,2019,2019-12-31,2019,363825.0,Births,Annual,United Kingdom,Secondary,True
+East,2020,2020-12-31,2020,30140.0,Births,Annual,United Kingdom,Primary,False
+East Midlands,2020,2020-12-31,2020,22890.0,Births,Annual,United Kingdom,Primary,False
+London,2020,2020-12-31,2020,79640.0,Births,Annual,United Kingdom,Primary,False
+North East,2020,2020-12-31,2020,9085.0,Births,Annual,United Kingdom,Primary,False
+North West,2020,2020-12-31,2020,35505.0,Births,Annual,United Kingdom,Primary,False
+Northern Ireland,2020,2020-12-31,2020,5670.0,Births,Annual,United Kingdom,Primary,False
+Scotland,2020,2020-12-31,2020,16850.0,Births,Annual,United Kingdom,Primary,False
+South East,2020,2020-12-31,2020,47685.0,Births,Annual,United Kingdom,Primary,False
+South West,2020,2020-12-31,2020,23370.0,Births,Annual,United Kingdom,Primary,False
+Wales,2020,2020-12-31,2020,11385.0,Births,Annual,United Kingdom,Primary,False
+West Midlands,2020,2020-12-31,2020,28145.0,Births,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2020,2020-12-31,2020,22655.0,Births,Annual,United Kingdom,Primary,False
+Total UK,2020,2020-12-31,2020,333020.0,Births,Annual,United Kingdom,Secondary,True
+East,2021,2021-12-31,2021,33150.0,Births,Annual,United Kingdom,Primary,False
+East Midlands,2021,2021-12-31,2021,23370.0,Births,Annual,United Kingdom,Primary,False
+London,2021,2021-12-31,2021,85305.0,Births,Annual,United Kingdom,Primary,False
+North East,2021,2021-12-31,2021,10080.0,Births,Annual,United Kingdom,Primary,False
+North West,2021,2021-12-31,2021,39135.0,Births,Annual,United Kingdom,Primary,False
+Northern Ireland,2021,2021-12-31,2021,6655.0,Births,Annual,United Kingdom,Primary,False
+Scotland,2021,2021-12-31,2021,18910.0,Births,Annual,United Kingdom,Primary,False
+South East,2021,2021-12-31,2021,48375.0,Births,Annual,United Kingdom,Primary,False
+South West,2021,2021-12-31,2021,25930.0,Births,Annual,United Kingdom,Primary,False
+Wales,2021,2021-12-31,2021,13945.0,Births,Annual,United Kingdom,Primary,False
+West Midlands,2021,2021-12-31,2021,34155.0,Births,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2021,2021-12-31,2021,24985.0,Births,Annual,United Kingdom,Primary,False
+Total UK,2021,2021-12-31,2021,363995.0,Births,Annual,United Kingdom,Secondary,True
+East,2022,2022-12-31,2022,31850.0,Births,Annual,United Kingdom,Primary,False
+East Midlands,2022,2022-12-31,2022,22685.0,Births,Annual,United Kingdom,Primary,False
+London,2022,2022-12-31,2022,76845.0,Births,Annual,United Kingdom,Primary,False
+North East,2022,2022-12-31,2022,9720.0,Births,Annual,United Kingdom,Primary,False
+North West,2022,2022-12-31,2022,36220.0,Births,Annual,United Kingdom,Primary,False
+Northern Ireland,2022,2022-12-31,2022,5385.0,Births,Annual,United Kingdom,Primary,False
+Scotland,2022,2022-12-31,2022,18870.0,Births,Annual,United Kingdom,Primary,False
+South East,2022,2022-12-31,2022,44160.0,Births,Annual,United Kingdom,Primary,False
+South West,2022,2022-12-31,2022,24510.0,Births,Annual,United Kingdom,Primary,False
+Wales,2022,2022-12-31,2022,12090.0,Births,Annual,United Kingdom,Primary,False
+West Midlands,2022,2022-12-31,2022,28695.0,Births,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2022,2022-12-31,2022,25895.0,Births,Annual,United Kingdom,Primary,False
+Total UK,2022,2022-12-31,2022,336925.0,Births,Annual,United Kingdom,Secondary,True
+East,2023,2023-12-31,2023,30360.0,Births,Annual,United Kingdom,Primary,False
+East Midlands,2023,2023-12-31,2023,20495.0,Births,Annual,United Kingdom,Primary,False
+London,2023,2023-12-31,2023,74650.0,Births,Annual,United Kingdom,Primary,False
+North East,2023,2023-12-31,2023,8965.0,Births,Annual,United Kingdom,Primary,False
+North West,2023,2023-12-31,2023,33005.0,Births,Annual,United Kingdom,Primary,False
+Northern Ireland,2023,2023-12-31,2023,5370.0,Births,Annual,United Kingdom,Primary,False
+Scotland,2023,2023-12-31,2023,18275.0,Births,Annual,United Kingdom,Primary,False
+South East,2023,2023-12-31,2023,42955.0,Births,Annual,United Kingdom,Primary,False
+South West,2023,2023-12-31,2023,22875.0,Births,Annual,United Kingdom,Primary,False
+Wales,2023,2023-12-31,2023,10520.0,Births,Annual,United Kingdom,Primary,False
+West Midlands,2023,2023-12-31,2023,26275.0,Births,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2023,2023-12-31,2023,22280.0,Births,Annual,United Kingdom,Primary,False
+Total UK,2023,2023-12-31,2023,316025.0,Births,Annual,United Kingdom,Secondary,True
+East,2024,2024-12-31,2024,29590.0,Births,Annual,United Kingdom,Primary,False
+East Midlands,2024,2024-12-31,2024,19985.0,Births,Annual,United Kingdom,Primary,False
+London,2024,2024-12-31,2024,75550.0,Births,Annual,United Kingdom,Primary,False
+North East,2024,2024-12-31,2024,9030.0,Births,Annual,United Kingdom,Primary,False
+North West,2024,2024-12-31,2024,33685.0,Births,Annual,United Kingdom,Primary,False
+Northern Ireland,2024,2024-12-31,2024,6235.0,Births,Annual,United Kingdom,Primary,False
+Scotland,2024,2024-12-31,2024,18420.0,Births,Annual,United Kingdom,Primary,False
+South East,2024,2024-12-31,2024,43015.0,Births,Annual,United Kingdom,Primary,False
+South West,2024,2024-12-31,2024,22330.0,Births,Annual,United Kingdom,Primary,False
+Wales,2024,2024-12-31,2024,10105.0,Births,Annual,United Kingdom,Primary,False
+West Midlands,2024,2024-12-31,2024,26880.0,Births,Annual,United Kingdom,Primary,False
+Yorkshire and The Humber,2024,2024-12-31,2024,22615.0,Births,Annual,United Kingdom,Primary,False
+Total UK,2024,2024-12-31,2024,317440.0,Births,Annual,United Kingdom,Secondary,True

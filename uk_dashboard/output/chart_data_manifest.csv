@@ -1,0 +1,12 @@
+Analysis Area,Requested Chart,Status,Output File,Notes
+Regional Analysis,Business Volumes by Region,Available,regional_business_volumes_trend.csv,"ONS data are annual, so use Reporting Period (year) rather than quarter."
+Regional Analysis,Deaths by Region,Available,regional_business_deaths_trend.csv,"ONS data are annual, so use Reporting Period (year) rather than quarter."
+Regional Analysis,Births by Region,Available,regional_business_births_trend.csv,"ONS data are annual, so use Reporting Period (year) rather than quarter."
+Sector Analysis,Business Volumes by Sector,Available,sector_business_volumes_trend.csv,Broad sectors are aggregated from two-digit SIC2007 division rows.
+Sector Analysis,Deaths by Sector,Available,sector_business_deaths_trend.csv,Broad sectors are aggregated from two-digit SIC2007 division rows.
+Sector Analysis,Births by Sector,Available,sector_business_births_trend.csv,Broad sectors are aggregated from two-digit SIC2007 division rows.
+UK Finance Lending Analysis,Lending Volume by Region,Not available,,"The supplied UK Finance workbook contains value of lending outstanding, not number of loans."
+UK Finance Lending Analysis,Lending Value by Region,Available,uk_finance_lending_value_by_region_trend.csv,Use Total Great Britain on the secondary axis because the postcode-sector lending workbook excludes Northern Ireland.
+UK Finance Lending Analysis,Lending Volume by Industry Sector,Not available,,The supplied UK Finance workbook does not contain lending volume or an industry-sector field.
+UK Finance Lending Analysis,Lending Value by Industry Sector,Not available,,"The field named Sector in the supplied UK Finance workbook is a postcode sector, not an industry sector such as Manufacturing."
+Optional Drill-down,Latest Lending Value by Postcode Sector,Available,uk_finance_latest_lending_by_postcode_sector.csv,"Useful for granular postcode drill-down or mapping, but not for an industry-sector chart."
